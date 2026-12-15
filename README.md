@@ -100,7 +100,7 @@ python scripts/train.py --data C:/path/to/headphones_data/data.yaml
 python scripts/detect_video.py --video my.mp4 --out result.mp4 --max-frames 300
 ```
 
-## Структура
+## Структура 
 
 ```
 app/            API и вспомогательные функции
