@@ -1,0 +1,15 @@
+venv/
+.venv/
+.git/
+.github/
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+scripts/
+runs/
+headphones_data/
+data/
+*.mp4
+*.md
+.env

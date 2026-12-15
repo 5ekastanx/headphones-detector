@@ -1,0 +1,6 @@
+# Пример файла для обучения. Подставь свой полный путь в path.
+path: C:/path/to/headphones_data
+train: images/train
+val: images/val
+names:
+  0: headphones
